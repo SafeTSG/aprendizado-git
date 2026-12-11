@@ -4,4 +4,6 @@ Este repositório de estudo reúne práticas de controle de versão com Git e re
 
 A branch `main` contém a apresentação inicial. A branch `feature/boas-praticas` acrescenta orientações para organizar o trabalho em equipe.
 
-Material de estudo do módulo de Git da EBAC preparado com apoio do ChatGPT.
+Material de estudo do módulo de Git da EBAC.
+
+Durante a elaboração desta atividade, foram utilizadas ferramentas de IA como apoio, inclusive para pesquisa e conferência dos resultados.
