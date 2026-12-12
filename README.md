@@ -6,4 +6,4 @@ A branch `main` contém a apresentação inicial. A branch `feature/boas-pratica
 
 Material de estudo do módulo de Git da EBAC.
 
-Usei IA nesta atividade, da pesquisa à revisão dos resultados.
+Utilizei a IA como ferramenta de apoio nesta atividade, inclusive na revisão das cinco boas práticas de Git e das diferenças entre as branches.
